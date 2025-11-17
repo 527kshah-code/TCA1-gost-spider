@@ -4,6 +4,7 @@ body {
     width: 100vw;
     display: flex;
     justify-content: center;
+    align-items: center;
     margin: 0;
     background: #424f6f;
 }
@@ -16,8 +17,8 @@ body {
     background: #424f6f;
 }
 
-:after,
-:before {
+*:after,
+*:before {
     box-sizing: inherit;
 }
 
@@ -30,7 +31,7 @@ body {
 
 #spooky #body {
     position: relative;
-    margin: 50px auto auto 0;
+    margin: 50px auto 0;
     width: 180px;
     height:220px;
     background: #f2fbf1;
@@ -56,7 +57,7 @@ body {
  }
 
  #spooky #body:after {
-    right: 18px;
+    right: -18px;
  }
 
  #spooky #body #eyes {
@@ -65,7 +66,7 @@ body {
     margin: 0 auto;
     padding: 90px 0 0;
     width: 90px;
-    height: 20px;
+    height: 30px;
  }
 
  #spooky #body #eyes:before,
@@ -91,6 +92,7 @@ body {
     content: '';
     display: block;
     background: #fff;
+    margin-left: 20px;
     width: 10px;
     height: 10px;
  }
@@ -104,7 +106,7 @@ body {
 }
 
  #spooky #body #feet > *,
- #spooky #body #feet::body,
+ #spooky #body #feet::before,
  #spooky #body #feet::after {
     content: '';
     width: 36px;
@@ -139,6 +141,52 @@ body {
  }
  /*end of ghost css*/
 
+ /*start cauldron*/
+@property --rise {
+   syntax: '<percentage>';
+   inherits: false;
+   initial-value: 100%;
+}
+@property --wobble-time {
+   syntax: '<angle>';
+   inherits: false;
+   initial-value: 0deg;
+}
+@property --steam-rise {
+   syntax: '<angle>';
+   inherits: false;
+   initial-value: 0%;
+}
+@property --potion-hue {
+   syntax: '<angle>';
+   inherits: false;
+   initial-value: 120deg;
+}
+@property --wind-time {
+   syntax: '<angle>';
+   inherits: false;
+   initial-value: 0deg;
+}
+@property --liquid-time {
+   syntax: '<angle>';
+   inherits: false;
+   initial-value: 0deg;
+}
+*, *::before, *::after {
+   box-sizing: border-box;
+   margin: 0;
+   padding:0;
+}
+ body{
+   position: relative;
+   height: 100vh;
+   display: grid;
+   place-items: center;
+ }
+ /*https://www.google.com/search?sca_esv=6405bf69fd380f07&rlz=1C1GCEA_enUS1179US1179&udm=7&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZud1z6kQpMfoEdCJxnpm_3YlUqOpj4OTU_HmqxOd8LCaN7mmZJ9GiO1Y6qpUtvCehvhiat3sW1zLXdlRFutI_Yw1jkLWsqN1b3odV1Rvv5vT5PKbVuJaJGDvKP7wCuAt0iWGLvv36qvsaVD1OsQXJjRsDeU1spUdBcQ4W2niJZ7vRpffOJ8HVwK2paTWTu0b6m9cSPA&q=how+to+code+a+cauldron+in+html+and+css&sa=X&ved=2ahUKEwiIuuPkqvmQAxXnD1kFHXB1AroQtKgLegQIFhAB&biw=1920&bih=911&safe=active&ssui=on#fpstate=ive&ip=1&vld=cid:41b7188b,vid:i-hb4LC-FaM,st:0*/
+ /*end cauldron*/
+
+/* start of spider*/
  html {
     background: #ff7855;
  }
